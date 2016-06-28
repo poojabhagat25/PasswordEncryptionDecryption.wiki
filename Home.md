@@ -1,5 +1,6 @@
 ## **AES password encryption decryption algorithm**
 
+AES stands for Advanced Encryption Standard.     
 In this project I used user's email address for generating key.
 
 Java Code:
@@ -45,5 +46,6 @@ import java.util.Arrays;
 		Key key = new SecretKeySpec(keyValue, ALGO);
 		return key;
 	}
+    }
 
-}
+The secret-key used for encryption/decryption is user's email address- converted to bytes.  The encrypted string at last encoded using 'new BASE64Encoder().encode(encVal)' that gives an ascii string.  During the decryption, the ascii base64encoded string  is decoded using 'new BASE64Decoder().decodeBuffer(encryptedData)' and then decrypted using cipher.doFinal().
