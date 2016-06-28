@@ -49,3 +49,5 @@ import java.util.Arrays;
     }
 
 The secret-key used for encryption/decryption is user's email address- converted to bytes.  The encrypted string at last encoded using 'new BASE64Encoder().encode(encVal)' that gives an ascii string.  During the decryption, the ascii base64encoded string  is decoded using 'new BASE64Decoder().decodeBuffer(encryptedData)' and then decrypted using cipher.doFinal().
+
+![](https://drive.google.com/file/d/0BzwoX5BLnZIKendzSm5UU2dUTFk/view?usp=sharing)
